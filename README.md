@@ -1,17 +1,3 @@
----
-license: apache-2.0
-datasets:
-- arafatanam/Mental-Health-Couseling
-- arafatanam/Student-Mental-Health-Counseling-10K
-language:
-- en
-base_model:
-- unsloth/Qwen2.5-7B-Instruct-bnb-4bit
-tags:
-- mental-health
-- student-focused
-- chatbot
----
 # Qwen2.5-7B-Instruct Fine-Tuned for Mental Health Counseling
 
 ## Model Overview
@@ -53,4 +39,5 @@ This model can be used for:
 
 - Providing mental health counseling support
 - Generating empathetic responses to mental health queries
+
 - Assisting in chatbot development for mental health applications
